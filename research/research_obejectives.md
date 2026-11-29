@@ -50,4 +50,21 @@ The research is expected to produce:
 * A formalized audit planning and execution decision problem.
 * Predictive and uncertainty-modelling methods.
 * A constrained multi-objective optimization model.
-* An evidence-grounded AI agen
+* An evidence-grounded AI agent workflow.
+* A feedback-driven re-optimization mechanism.
+* An integrated research prototype.
+* Experimental results and a documented evaluation of the framework’s capabilities and limitations.
+
+4. Research Scope and Limitations
+
+The initial research application focuses on quality auditing in medical software development, including internal quality audits, supplier quality audits and independent QMS assessments.
+
+The framework is intended to support professional audit decision-making rather than replace auditors or autonomously certify regulatory compliance.
+
+Initial experiments may use synthetic or appropriately authorized and anonymized data. The generalizability of the findings to other industries and audit contexts will depend on further validation.
+
+5. Research Status
+
+Current status: Conceptual research and preliminary framework design.
+
+The research objectives provide the planned direction of investigation. Their technical implementation and prioritization will be refined based on the literature review, research gap analysis, data availability and experimental feasibility.
