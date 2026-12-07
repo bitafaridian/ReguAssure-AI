@@ -1,3 +1,6 @@
+### 1. Purpose
+This document defines the preliminary validation tests for the risk-weighted audit coverage function.
+
 ### 2. Numerical Test
 
 For risk category R2:
