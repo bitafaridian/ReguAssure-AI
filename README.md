@@ -8,7 +8,7 @@ Auditing processes often involve times consuming evidence reviews, complex risk 
 The central challenge to improve audit efficiency and resource utilization without compromising audit quality evidence traceability, or regulatory requirements. 
 # Research Objective
 To design, implement and evaluate a hybrid AI framework that optimizes audit planning and execution by:
-Predicting audit riss, task complexity, and expected effort.
+Predicting audit risk, task complexity, and expected effort.
 Prioritizing audit activities and allocating limited sources.
 Automating selected audit procedures through AI agents.
 Maintaining evidence traceability and human validation.
