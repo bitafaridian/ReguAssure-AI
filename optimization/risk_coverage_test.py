@@ -71,3 +71,55 @@ assert coverage_3 >= coverage_1
 assert coverage_4 == 1.0
 
 print("\nAll basic validation tests passed.")
+# Additional validation tests - Negative Tests
+
+def expect_value_error(test_name, function):
+    try:
+        function()
+    except ValueError:
+        print(test_name, "PASSED")
+    else:
+        raise AssertionError(test_name + " FAILED")
+
+
+# Test 5: Effort exceeds maximum
+expect_value_error(
+    "Test 5 - Excessive effort",
+    lambda: calculate_risk_coverage(
+        {"A2": 60, "A3": 20},
+        max_efforts,
+        beta
+    )
+)
+
+# Test 6: Negative effort
+expect_value_error(
+    "Test 6 - Negative effort",
+    lambda: calculate_risk_coverage(
+        {"A2": -5, "A3": 20},
+        max_efforts,
+        beta
+    )
+)
+
+# Test 7: Invalid beta coefficient
+expect_value_error(
+    "Test 7 - Invalid beta",
+    lambda: calculate_risk_coverage(
+        project_efforts,
+        max_efforts,
+        {"A2": 1.5, "A3": 0.5}
+    )
+)
+
+# Test 8: Zero maximum effort
+expect_value_error(
+    "Test 8 - Zero maximum effort",
+    lambda: calculate_risk_coverage(
+        project_efforts,
+        {"A2": 0, "A3": 45},
+        beta
+    )
+)
+
+print("\nAll negative validation tests passed.")
